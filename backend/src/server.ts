@@ -137,7 +137,8 @@ async function rotinaDiariaAgenda(): Promise<void> {
 }
 
 // Em hospedagens (Render etc.) a porta vem em PORT; localmente usamos SERVER_PORT.
-const PORT = Number(process.env['SERVER_PORT'] ?? process.env['PORT'] ?? 3000);
+// Valores vazios são ignorados (evita cair na porta 0).
+const PORT = Number(process.env['PORT'] || process.env['SERVER_PORT'] || 3000);
 // 0.0.0.0: o celular (Expo Go) acessa pela rede Wi-Fi.
 // Use SERVER_HOST=127.0.0.1 para aceitar somente conexões locais.
 const HOST = process.env['SERVER_HOST'] ?? '0.0.0.0';
