@@ -27,7 +27,10 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "br.com.luanadamazio.app"
+      "package": "br.com.luanadamazio.app",
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -42,6 +45,12 @@
         }
       ],
       "expo-sharing"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f97c203f-a555-4b98-9ced-952f7d0f1312"
+      }
+    },
+    "owner": "thomasjefersonm"
   }
 }
