@@ -157,4 +157,3 @@ Os arquivos `.env` estão no `.gitignore` e **nunca** devem ser enviados ao repo
 
 ## Observações
 - A IA é um apoio: a decisão clínica é sempre da profissional. No plano gratuito do Gemini, use apenas dados de teste.
-- O cadastro de profissional é aberto, como na versão web do sistema.

@@ -7,7 +7,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 export const API_URL = (process.env.EXPO_PUBLIC_API_URL || '').replace(/\/$/, '');
 
 const CHAVE_TOKEN = 'luana.token';
-const TEMPO_LIMITE_MS = 15000;
+// 60 s: servidores gratuitos na nuvem "dormem" e a primeira resposta pode demorar.
+const TEMPO_LIMITE_MS = 60000;
 
 // A tela de sessão registra aqui o que fazer quando o token expira (401): voltar ao login.
 let aoExpirar = null;
